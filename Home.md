@@ -8,4 +8,4 @@ And then you can update your project when you run again
 
 You can also update your entities by running again the entity sub-generator, for example if your entity is named Foo
 
-`yo jhipster:entity MyUpgradeCheck`
+`yo jhipster:entity MyUpgradeDomain`
